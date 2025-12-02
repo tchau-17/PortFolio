@@ -1,0 +1,48 @@
+describe("PortfolioTest", () => {
+  it("tests PortfolioTest", () => {
+    cy.viewport(984, 923);
+    cy.visit("http://localhost:5173/");
+    cy.get("header > div > a:nth-of-type(2) > button").click();
+    cy.get("#root > div a").click();
+    cy.get("a:nth-of-type(3) > button").click();
+    cy.get("div:nth-of-type(1) > img").click();
+    cy.get("div:nth-of-type(2) > img").click();
+    cy.get("div:nth-of-type(3) > img").click();
+    cy.get("a:nth-of-type(4) > button").click();
+    cy.get("div:nth-of-type(1) > img").click();
+    cy.get("div:nth-of-type(2) > h3").click();
+    cy.get("div:nth-of-type(3) > img").click();
+    cy.get("a:nth-of-type(5) > button").click();
+    cy.get("#root > div button").click();
+    cy.get("div > div > a:nth-of-type(1) > button").click();
+    cy.get("#_r_8_").click();
+    cy.get("a").click();
+    cy.get("#name").click();
+    cy.get("#name").type("Thai Chau Dao");
+    cy.get("#email").click();
+    cy.get("#email").type("admin@example.com");
+    cy.get("#password").click();
+    cy.get("#password").type("123qwe");
+    cy.get("button").click();
+    cy.get("a").click();
+    cy.get("#_r_g_").click();
+    cy.get("#_r_g_").type("admin@example.com");
+    cy.get("#_r_h_").click();
+    cy.get("#_r_h_").type("123qwe");
+    cy.get("button").click();
+    cy.get("div > div > a:nth-of-type(1) > button").click();
+    cy.visit("http://localhost:5173/homepage");
+    cy.get("div > div > a:nth-of-type(2) > button").click();
+    cy.get("#password").click();
+    cy.get("#password").type("123qwe");
+    cy.get("button").click();
+    cy.visit("http://localhost:5173/user/692f4433092432240c2b5686");
+    cy.visit("http://localhost:5173/user/692f4433092432240c2b5686/edit");
+    cy.visit("http://localhost:5173/homepage");
+    cy.get("button > [data-testid='AccountCircleIcon']").click();
+    cy.get("li").click();
+    cy.get("xpath///*[@data-testid=\"HomeIcon\"]/path").click();
+    cy.get("div.mission-statement").click();
+  });
+});
+//# recorderSourceMap=BCBDBEBFBGBHBIBJBKBLBMBNBOBPBQBRBSBTBUBVBWBXBYBZBaBbBcBdBeBfBgBBhBBiBBjBBkBBlBBmBBnBBoBBpBBqBBrBBsBB

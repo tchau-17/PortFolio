@@ -1,0 +1,834 @@
+{
+    "title": "PortfolioTest",
+    "selectorAttribute": "test",
+    "steps": [
+        {
+            "type": "setViewport",
+            "width": 984,
+            "height": 923,
+            "deviceScaleFactor": 1,
+            "isMobile": false,
+            "hasTouch": false,
+            "isLandscape": false
+        },
+        {
+            "type": "navigate",
+            "url": "http://localhost:5173/",
+            "assertedEvents": [
+                {
+                    "type": "navigation",
+                    "url": "http://localhost:5173/",
+                    "title": "Thai's Portfolio"
+                }
+            ]
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "header > div > a:nth-of-type(2) > button"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/header/div/a[2]/button"
+                ],
+                [
+                    "pierce/header > div > a:nth-of-type(2) > button"
+                ],
+                [
+                    "aria/ABOUT ME[role=\"button\"]"
+                ],
+                [
+                    "text/About Me"
+                ]
+            ],
+            "offsetY": 9.25,
+            "offsetX": 61
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "#root > div a"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/div/div/div/ul/li[2]/a"
+                ],
+                [
+                    "pierce/#root > div a"
+                ],
+                [
+                    "aria/View my Resume"
+                ],
+                [
+                    "text/View my Resume"
+                ]
+            ],
+            "offsetY": 13.96875,
+            "offsetX": 113.40625
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "a:nth-of-type(3) > button"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/header/div/a[3]/button"
+                ],
+                [
+                    "pierce/a:nth-of-type(3) > button"
+                ],
+                [
+                    "aria/PROJECTS[role=\"button\"]"
+                ],
+                [
+                    "text/Projects"
+                ]
+            ],
+            "offsetY": 28.25,
+            "offsetX": 20.515625
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "div:nth-of-type(1) > img"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/div/div/div/div[1]/img"
+                ],
+                [
+                    "pierce/div:nth-of-type(1) > img"
+                ],
+                [
+                    "aria/Electronic Device Online Store[role=\"image\"]"
+                ]
+            ],
+            "offsetY": 198.09375,
+            "offsetX": 387
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "div:nth-of-type(2) > img"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/div/div/div/div[2]/img"
+                ],
+                [
+                    "pierce/div:nth-of-type(2) > img"
+                ],
+                [
+                    "aria/Smart HomeLink Mobile App[role=\"image\"]"
+                ]
+            ],
+            "offsetY": 101.84375,
+            "offsetX": 18.34375
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "div:nth-of-type(3) > img"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/div/div/div/div[3]/img"
+                ],
+                [
+                    "pierce/div:nth-of-type(3) > img"
+                ],
+                [
+                    "aria/Portfolio[role=\"image\"]"
+                ]
+            ],
+            "offsetY": 126.34375,
+            "offsetX": 449
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "a:nth-of-type(4) > button"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/header/div/a[4]/button"
+                ],
+                [
+                    "pierce/a:nth-of-type(4) > button"
+                ],
+                [
+                    "aria/SERVICE[role=\"button\"]"
+                ],
+                [
+                    "text/Service"
+                ]
+            ],
+            "offsetY": 18.25,
+            "offsetX": 37.078125
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "div:nth-of-type(1) > img"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/div/div/div/div[1]/img"
+                ],
+                [
+                    "pierce/div:nth-of-type(1) > img"
+                ],
+                [
+                    "aria/Web Development[role=\"image\"]"
+                ]
+            ],
+            "offsetY": 150.71595764160156,
+            "offsetX": 210.5
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "div:nth-of-type(2) > h3"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/div/div/div/div[2]/h3"
+                ],
+                [
+                    "pierce/div:nth-of-type(2) > h3"
+                ],
+                [
+                    "aria/Mobile Apps[role=\"heading\"]"
+                ],
+                [
+                    "text/Mobile Apps"
+                ]
+            ],
+            "offsetY": 21.616363525390625,
+            "offsetX": 184.5
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "div:nth-of-type(3) > img"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/div/div/div/div[3]/img"
+                ],
+                [
+                    "pierce/div:nth-of-type(3) > img"
+                ],
+                [
+                    "aria/General Programming[role=\"image\"]"
+                ]
+            ],
+            "offsetY": 75.87158203125,
+            "offsetX": 231.5
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "a:nth-of-type(5) > button"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/header/div/a[5]/button"
+                ],
+                [
+                    "pierce/a:nth-of-type(5) > button"
+                ],
+                [
+                    "aria/CONTACT[role=\"button\"]"
+                ],
+                [
+                    "text/Contact"
+                ]
+            ],
+            "offsetY": 35.25,
+            "offsetX": 62.734375
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "#root > div button"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/div/div/form/button"
+                ],
+                [
+                    "pierce/#root > div button"
+                ],
+                [
+                    "aria/Send"
+                ]
+            ],
+            "offsetY": 20.71875,
+            "offsetX": 566.5
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "div > div > a:nth-of-type(1) > button"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/header/div/div/a[1]/button"
+                ],
+                [
+                    "pierce/div > div > a:nth-of-type(1) > button"
+                ],
+                [
+                    "aria/SIGN IN[role=\"button\"]"
+                ],
+                [
+                    "text/Sign In"
+                ]
+            ],
+            "offsetY": 18.25,
+            "offsetX": 32.5
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "#_r_8_"
+                ],
+                [
+                    "xpath///*[@id=\"_r_8_\"]"
+                ],
+                [
+                    "pierce/#_r_8_"
+                ],
+                [
+                    "aria/Email"
+                ]
+            ],
+            "offsetY": 28.984375,
+            "offsetX": 237
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "a"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/div/div/div/form/p/a"
+                ],
+                [
+                    "pierce/a"
+                ],
+                [
+                    "aria/Sign Up!"
+                ],
+                [
+                    "text/Sign Up!"
+                ]
+            ],
+            "offsetY": 16.484375,
+            "offsetX": 37.453125
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "#name"
+                ],
+                [
+                    "xpath///*[@id=\"name\"]"
+                ],
+                [
+                    "pierce/#name"
+                ],
+                [
+                    "aria/Name"
+                ]
+            ],
+            "offsetY": 42.59375,
+            "offsetX": 220
+        },
+        {
+            "type": "change",
+            "value": "Thai Chau Dao",
+            "selectors": [
+                [
+                    "#name"
+                ],
+                [
+                    "xpath///*[@id=\"name\"]"
+                ],
+                [
+                    "pierce/#name"
+                ],
+                [
+                    "aria/Name"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "#email"
+                ],
+                [
+                    "xpath///*[@id=\"email\"]"
+                ],
+                [
+                    "pierce/#email"
+                ],
+                [
+                    "aria/Email"
+                ]
+            ],
+            "offsetY": 20.59375,
+            "offsetX": 182
+        },
+        {
+            "type": "change",
+            "value": "admin@example.com",
+            "selectors": [
+                [
+                    "#email"
+                ],
+                [
+                    "xpath///*[@id=\"email\"]"
+                ],
+                [
+                    "pierce/#email"
+                ],
+                [
+                    "aria/Email"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "#password"
+                ],
+                [
+                    "xpath///*[@id=\"password\"]"
+                ],
+                [
+                    "pierce/#password"
+                ],
+                [
+                    "aria/Password"
+                ]
+            ],
+            "offsetY": 49.59375,
+            "offsetX": 152
+        },
+        {
+            "type": "change",
+            "value": "123qwe",
+            "selectors": [
+                [
+                    "#password"
+                ],
+                [
+                    "xpath///*[@id=\"password\"]"
+                ],
+                [
+                    "pierce/#password"
+                ],
+                [
+                    "aria/Password"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "button"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/div/div/div/form/button"
+                ],
+                [
+                    "pierce/button"
+                ],
+                [
+                    "aria/SIGN UP"
+                ]
+            ],
+            "offsetY": 7.59375,
+            "offsetX": 164
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "a"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/div/div[1]/div/form/p/a"
+                ],
+                [
+                    "pierce/a"
+                ],
+                [
+                    "aria/Sign In"
+                ],
+                [
+                    "text/Sign In"
+                ]
+            ],
+            "offsetY": 8.09375,
+            "offsetX": 33.375
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "#_r_g_"
+                ],
+                [
+                    "xpath///*[@id=\"_r_g_\"]"
+                ],
+                [
+                    "pierce/#_r_g_"
+                ],
+                [
+                    "aria/Email"
+                ]
+            ],
+            "offsetY": 42.984375,
+            "offsetX": 148
+        },
+        {
+            "type": "change",
+            "value": "admin@example.com",
+            "selectors": [
+                [
+                    "#_r_g_"
+                ],
+                [
+                    "xpath///*[@id=\"_r_g_\"]"
+                ],
+                [
+                    "pierce/#_r_g_"
+                ],
+                [
+                    "aria/Email"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "#_r_h_"
+                ],
+                [
+                    "xpath///*[@id=\"_r_h_\"]"
+                ],
+                [
+                    "pierce/#_r_h_"
+                ],
+                [
+                    "aria/Password"
+                ]
+            ],
+            "offsetY": 9.984375,
+            "offsetX": 133
+        },
+        {
+            "type": "change",
+            "value": "123qwe",
+            "selectors": [
+                [
+                    "#_r_h_"
+                ],
+                [
+                    "xpath///*[@id=\"_r_h_\"]"
+                ],
+                [
+                    "pierce/#_r_h_"
+                ],
+                [
+                    "aria/Password"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "button"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/div/div/div/form/button"
+                ],
+                [
+                    "pierce/button"
+                ],
+                [
+                    "aria/SIGN IN"
+                ]
+            ],
+            "offsetY": 13.984375,
+            "offsetX": 149
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "div > div > a:nth-of-type(1) > button"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/header/div/div/a[1]/button"
+                ],
+                [
+                    "pierce/div > div > a:nth-of-type(1) > button"
+                ],
+                [
+                    "aria/PROFILE[role=\"button\"]"
+                ],
+                [
+                    "text/Profile"
+                ]
+            ],
+            "offsetY": 11.5,
+            "offsetX": 55.625
+        },
+        {
+            "type": "navigate",
+            "url": "http://localhost:5173/homepage",
+            "assertedEvents": [
+                {
+                    "type": "navigation",
+                    "url": "http://localhost:5173/homepage",
+                    "title": "Thai's Portfolio"
+                }
+            ]
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "div > div > a:nth-of-type(2) > button"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/header/div/div/a[2]/button"
+                ],
+                [
+                    "pierce/div > div > a:nth-of-type(2) > button"
+                ],
+                [
+                    "aria/EDIT[role=\"button\"]"
+                ],
+                [
+                    "text/Edit"
+                ]
+            ],
+            "offsetY": 24.5,
+            "offsetX": 45.703125
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "#password"
+                ],
+                [
+                    "xpath///*[@id=\"password\"]"
+                ],
+                [
+                    "pierce/#password"
+                ],
+                [
+                    "aria/Password"
+                ]
+            ],
+            "offsetY": 26,
+            "offsetX": 49
+        },
+        {
+            "type": "change",
+            "value": "123qwe",
+            "selectors": [
+                [
+                    "#password"
+                ],
+                [
+                    "xpath///*[@id=\"password\"]"
+                ],
+                [
+                    "pierce/#password"
+                ],
+                [
+                    "aria/Password"
+                ]
+            ],
+            "target": "main"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "button"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/div/div[2]/button"
+                ],
+                [
+                    "pierce/button"
+                ],
+                [
+                    "aria/SUBMIT"
+                ],
+                [
+                    "text/Submit"
+                ]
+            ],
+            "offsetY": 17,
+            "offsetX": 44.34375
+        },
+        {
+            "type": "navigate",
+            "url": "http://localhost:5173/user/692f4433092432240c2b5686",
+            "assertedEvents": [
+                {
+                    "type": "navigation",
+                    "url": "http://localhost:5173/user/692f4433092432240c2b5686",
+                    "title": "Thai's Portfolio"
+                }
+            ]
+        },
+        {
+            "type": "navigate",
+            "url": "http://localhost:5173/user/692f4433092432240c2b5686/edit",
+            "assertedEvents": [
+                {
+                    "type": "navigation",
+                    "url": "http://localhost:5173/user/692f4433092432240c2b5686/edit",
+                    "title": "Thai's Portfolio"
+                }
+            ]
+        },
+        {
+            "type": "navigate",
+            "url": "http://localhost:5173/homepage",
+            "assertedEvents": [
+                {
+                    "type": "navigation",
+                    "url": "http://localhost:5173/homepage",
+                    "title": "Thai's Portfolio"
+                }
+            ]
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "button > [data-testid='AccountCircleIcon']"
+                ],
+                [
+                    "xpath///*[@data-testid=\"AccountCircleIcon\"]"
+                ],
+                [
+                    "pierce/button > [data-testid='AccountCircleIcon']"
+                ]
+            ],
+            "offsetY": 22.5,
+            "offsetX": 0
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "li"
+                ],
+                [
+                    "xpath//html/body/div[2]/div[3]/ul/li"
+                ],
+                [
+                    "pierce/li"
+                ],
+                [
+                    "aria/Logout"
+                ],
+                [
+                    "text/Logout"
+                ]
+            ],
+            "offsetY": 6,
+            "offsetX": 100
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "a:nth-of-type(1) path"
+                ],
+                [
+                    "xpath///*[@data-testid=\"HomeIcon\"]/path"
+                ],
+                [
+                    "pierce/a:nth-of-type(1) path"
+                ]
+            ],
+            "offsetY": 10,
+            "offsetX": 11
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "div.mission-statement"
+                ],
+                [
+                    "xpath///*[@id=\"root\"]/div/div/div[2]"
+                ],
+                [
+                    "pierce/div.mission-statement"
+                ]
+            ],
+            "offsetY": 70.875,
+            "offsetX": 314
+        }
+    ]
+}
